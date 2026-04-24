@@ -1,0 +1,9 @@
+{
+  "name": "today-attended",
+  "version": "1.0.0",
+  "description": "今日も出勤した - App #68 of 100 Web Apps Challenge",
+  "scripts": {
+    "dev": "npx serve public",
+    "start": "npx serve public"
+  }
+}
